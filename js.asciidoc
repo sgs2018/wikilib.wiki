@@ -1,0 +1,32 @@
+
+<script>
+
+nn=200*1000*1000
+
+
+function maina(x) {
+ var a =x ;
+ var  s=0.0;
+  var na=a;
+
+
+ while (a > 0.1) { 
+  //200m to 2 sum no.1.001
+    
+    s=s+1/a;
+    a-- ;
+  
+ }
+
+return s ;
+
+}
+
+ta=  Date.now()
+sa=maina(nn)
+tb=  Date.now()
+tc=(tb-ta)/1000
+nb=nn/1000000
+alert(   ["sum num result rps ",nb,sa, nb/tc]  )
+
+</script>
